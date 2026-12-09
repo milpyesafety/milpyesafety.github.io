@@ -1,6 +1,6 @@
 /* 밀폐 — 오프라인 캐시
    ※ 앱을 수정해서 다시 올릴 때는 아래 VERSION 숫자를 올려야 사용자 기기에 새 버전이 적용됩니다. */
-const VERSION = 'v5.0.19-gh1';
+const VERSION = 'v5.0.19-gh2';
 const CACHE = 'csr-' + VERSION;
 const SHELL = ['./', './index.html', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png', './icons/apple-touch-icon.png'];
