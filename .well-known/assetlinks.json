@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.milpye.safety",
+        "sha256_cert_fingerprints": ["AD:51:1D:C5:66:33:8B:D8:9A:C5:79:90:B0:7D:73:15:57:BC:4F:47:81:A7:76:61:11:E1:03:52:8D:3D:D2:3A"]
+      }
+    }]
